@@ -36,6 +36,7 @@ from salesforceObj import SalesforceObj
 
 global salesforce_I
 
+
 module = GetParams("module")
 
 try:
@@ -48,8 +49,9 @@ try:
         client_secret = GetParams("client_secret")
         token = GetParams("token")
         domain = GetParams("domain")
+        timeout = GetParams("timeout")
 
-        salesforce_I = SalesforceObj(username, password, client_id, client_secret, token, domain)
+        salesforce_I = SalesforceObj(username, password, client_id, client_secret, token, domain, timeout=timeout)
 
         resultConnection = False
 

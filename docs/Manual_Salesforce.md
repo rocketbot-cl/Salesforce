@@ -4,13 +4,16 @@
 
 # Salesforce
   
-Interact with the Salesforce's ecosystem.  
+Module for interacting with the Salesforce ecosystem..  
+
+*Read this in other languages: [English](Manual_Salesforce.md), [Português](Manual_Salesforce.pr.md), [Español](Manual_Salesforce.es.md)*
   
 ![banner](imgs/Banner_Salesforce.png)
 ## How to install this module
   
-__Download__ and __install__ the content in 'modules' folder in Rocketbot path  
-
+To install the module in Rocketbot Studio, it can be done in two ways:
+1. Manual: __Download__ the .zip file and unzip it in the modules folder. The folder name must be the same as the module and inside it must have the following files and folders: \__init__.py, package.json, docs, example and libs. If you have the application open, refresh your browser to be able to use the new module.
+2. Automatic: When entering Rocketbot Studio on the right margin you will find the **Addons** section, select **Install Mods**, search for the desired module and press install.  
 
 ## How to use this module
   
@@ -18,12 +21,9 @@ Before using this module, you will need from SalesForce:
 
  * Username.
  * Password.
- * 
-Consumer Key (obtains from App Manager | Setup -> App Manager -> "View" to your API app).
- * Consumer Secret (obtains 
-from App Manager | Setup -> App Manager -> "View" to your API app).
- * Security Token (obtains from My Personal 
-Information | Profile -> Settings -> Reset My Security Token).
+ * Consumer Key (obtains from App Manager | Setup -> App Manager -> "View" to your API app).
+ * Consumer Secret (obtains from App Manager | Setup -> App Manager -> "View" to your API app).
+ * Security Token (obtains from My Personal Information | Profile -> Settings -> Reset My Security Token).
 
 
 ## Description of the commands
@@ -39,6 +39,7 @@ Enable the conection to Salesforce
 |client_secret||E6F1E861EED2E92DB0DA70131307C738D91|
 |token||4Tl3VbIRSYMNTs4|
 |domain||rocketbot.my|
+|Connection timeout (sec)|Maximum seconds to establish the connection with Salesforce. Default 30.|30|
 |Assign result to variable||Variable|
 
 ### Get resources list
