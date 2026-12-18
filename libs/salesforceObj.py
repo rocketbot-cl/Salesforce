@@ -1,18 +1,10 @@
 import requests
 import json
-
-
+import math
 
 DEFAULT_CONNECT_TIMEOUT = 30  # segundos para establecer la conexión
 DEFAULT_READ_TIMEOUT = 60     # segundos para esperar la respuesta
 
-
-def to_seconds(value, default):
-    try:
-        value = float(value)
-        return value if value > 0 else default
-    except (TypeError, ValueError):
-        return default
 
 
 def request(method, url, timeout, **kwargs):
@@ -37,8 +29,21 @@ class SalesforceObj:
             self.token = token
             self.domain = domain
             self.accessToken = ""
-            self.timeout = (DEFAULT_CONNECT_TIMEOUT, to_seconds(timeout, DEFAULT_READ_TIMEOUT))
+            
+            if timeout in (None,""):
+                to_seconds = DEFAULT_READ_TIMEOUT
+                
+            else:
+                try:
+                    to_seconds = float(timeout)
+                except (ValueError, TypeError):
+                    raise Exception("The timeout must be a number of seconds.")
 
+                if not math.isfinite(to_seconds) or to_seconds <= 0:
+                    raise Exception("The timeout must be greater than 0.")
+            
+            self.timeout=(DEFAULT_CONNECT_TIMEOUT, to_seconds)
+            
             data = {"grant_type":"password",
                     "client_id":f"{client_id}",
                     "client_secret":f"{client_secret}",

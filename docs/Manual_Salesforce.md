@@ -39,7 +39,7 @@ Enable the conection to Salesforce
 |client_secret||E6F1E861EED2E92DB0DA70131307C738D91|
 |token||4Tl3VbIRSYMNTs4|
 |domain||rocketbot.my|
-|Connection timeout (sec)|Maximum seconds to establish the connection with Salesforce. Default 30.|30|
+|Optional timeout (seconds)|Maximum time to establish a connection with Salesforce, in seconds. Default 30 seconds.|30|
 |Assign result to variable||Variable|
 
 ### Get resources list

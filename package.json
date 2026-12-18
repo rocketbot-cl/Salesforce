@@ -7,7 +7,7 @@
         "pr": "Módulo para interagir com o ecossistema Salesforce."
     },
     "disclaimer":"THERE IS NO WARRANTY FOR THE PROGRAM, TO THE EXTENT PERMITTED BY APPLICABLE LAW. EXCEPT WHEN OTHERWISE STATED IN WRITING THE COPYRIGHT HOLDERS AND/OR OTHER PARTIES PROVIDE THE PROGRAM “AS IS” WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE. THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE PROGRAM IS WITH YOU. SHOULD THE PROGRAM PROVE DEFECTIVE, YOU ASSUME THE COST OF ALL NECESSARY SERVICING, REPAIR OR CORRECTION.",
-    "version":"1.0.1",
+    "version":"1.0.2",
     "license": "MIT",
     "homepage":"http://rocketbot.com/",
     "linux": true,
@@ -148,14 +148,14 @@
                             "pr": "30"
                         },
                         "title": {
-                            "es": "Tiempo para conectar (seg):",
-                            "en": "Connection timeout (sec):",
-                            "pr": "Tempo para conectar (seg):"
+                            "es": "Timeout opcional (segundos)",
+                            "en": "Optional timeout (seconds)",
+                            "pr": "Timeout opcional (segundos)"
                         },
                         "description": {
-                            "es": "Segundos máximos para establecer la conexión con Salesforce. Por defecto 30.",
-                            "en": "Maximum seconds to establish the connection with Salesforce. Default 30.",
-                            "pr": "Segundos máximos para estabelecer a conexão com o Salesforce. Padrão 30."
+                            "es": "Tiempo máximo para establecer la conexión con Salesforce, en segundos. Por defecto: 30 segundos.",
+                            "en": "Maximum time to establish a connection with Salesforce, in seconds. Default: 30 seconds.",
+                            "pr": "Tempo máximo para estabelecer uma conexão com o Salesforce, em segundos. Padrão: 30 segundos."
                         },
                         "id": "timeout",
                         "css": "col-md-6",
