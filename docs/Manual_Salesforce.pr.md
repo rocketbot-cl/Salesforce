@@ -4,13 +4,16 @@
 
 # Salesforce
   
-Interaja com o ecossistema do Salesforce.  
+Módulo para interagir com o ecossistema Salesforce.  
+
+*Read this in other languages: [English](Manual_Salesforce.md), [Português](Manual_Salesforce.pr.md), [Español](Manual_Salesforce.es.md)*
   
 ![banner](imgs/Banner_Salesforce.png)
 ## Como instalar este módulo
   
-__Baixe__ e __instale__ o conteúdo na pasta 'modules' no caminho do Rocketbot  
-
+Para instalar o módulo no Rocketbot Studio, pode ser feito de duas formas:
+1. Manual: __Baixe__ o arquivo .zip e descompacte-o na pasta módulos. O nome da pasta deve ser o mesmo do módulo e dentro dela devem ter os seguintes arquivos e pastas: \__init__.py, package.json, docs, example e libs. Se você tiver o aplicativo aberto, atualize seu navegador para poder usar o novo módulo.
+2. Automático: Ao entrar no Rocketbot Studio na margem direita você encontrará a seção **Addons**, selecione **Install Mods**, procure o módulo desejado e aperte instalar.  
 
 
 
@@ -38,6 +41,7 @@ Conecte sua conta do Salesforce
 |client_secret||E6F1E861EED2E92DB0DA70131307C738D91|
 |token||4Tl3VbIRSYMNTs4|
 |domain||rocketbot.my|
+|Timeout opcional (segundos)|Tempo máximo de espera pela resposta do Salesforce, em segundos. Padrão 60 segundos.|60|
 |Atribuir resultado à variável||Variável|
 
 ### Obter lista de recursos

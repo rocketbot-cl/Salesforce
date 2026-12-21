@@ -4,27 +4,15 @@
 
 # Salesforce
   
-Interaja com o ecossistema do Salesforce.  
+Módulo para interagir com o ecossistema Salesforce.  
+
+*Read this in other languages: [English](README.md), [Português](README.pr.md), [Español](README.es.md)*
 
 ## Como instalar este módulo
   
-__Baixe__ e __instale__ o conteúdo na pasta 'modules' no caminho do Rocketbot  
-
-
-
-
-## Como usar este módulo
-  
-Antes de usar este módulo, você precisará do SalesForce:
-
- * Username.
- * Password.
- * 
-Consumer Key (é obtido de App Manager | Setup -> App Manager -> "Visualizar" seu aplicativo de API).
- * Consumer Secret 
-(é obtido de App Manager | Setup -> App Manager -> "Visualizar" seu aplicativo de API).
- * Security Token (é obtido de 
-My Personal Information | Profile -> Settings -> Reiniciar My Security Token).
+Para instalar o módulo no Rocketbot Studio, pode ser feito de duas formas:
+1. Manual: __Baixe__ o arquivo .zip e descompacte-o na pasta módulos. O nome da pasta deve ser o mesmo do módulo e dentro dela devem ter os seguintes arquivos e pastas: \__init__.py, package.json, docs, example e libs. Se você tiver o aplicativo aberto, atualize seu navegador para poder usar o novo módulo.
+2. Automático: Ao entrar no Rocketbot Studio na margem direita você encontrará a seção **Addons**, selecione **Install Mods**, procure o módulo desejado e aperte instalar.  
 
 
 ## Overview
