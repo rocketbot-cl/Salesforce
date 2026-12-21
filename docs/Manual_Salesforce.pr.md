@@ -41,7 +41,7 @@ Conecte sua conta do Salesforce
 |client_secret||E6F1E861EED2E92DB0DA70131307C738D91|
 |token||4Tl3VbIRSYMNTs4|
 |domain||rocketbot.my|
-|Timeout opcional (segundos)|Tempo máximo para estabelecer uma conexão com o Salesforce, em segundos. Padrão 30 segundos.|30|
+|Timeout opcional (segundos)|Tempo máximo de espera pela resposta do Salesforce, em segundos. Padrão 60 segundos.|60|
 |Atribuir resultado à variável||Variável|
 
 ### Obter lista de recursos

@@ -143,9 +143,9 @@
                     {
                         "type": "input",
                         "placeholder": {
-                            "es": "30",
-                            "en": "30",
-                            "pr": "30"
+                            "es": "60",
+                            "en": "60",
+                            "pr": "60"
                         },
                         "title": {
                             "es": "Timeout opcional (segundos)",
@@ -153,9 +153,9 @@
                             "pr": "Timeout opcional (segundos)"
                         },
                         "description": {
-                            "es": "Tiempo máximo para establecer la conexión con Salesforce, en segundos. Por defecto: 30 segundos.",
-                            "en": "Maximum time to establish a connection with Salesforce, in seconds. Default: 30 seconds.",
-                            "pr": "Tempo máximo para estabelecer uma conexão com o Salesforce, em segundos. Padrão: 30 segundos."
+                            "es": "Tiempo máximo de espera de la respuesta de Salesforce, en segundos. Por defecto: 60 segundos.",
+                            "en": "Maximum wait time for a response from Salesforce, in seconds. Default: 60 seconds.",
+                            "pr": "Tempo máximo de espera pela resposta do Salesforce, em segundos. Padrão: 60 segundos."
                         },
                         "id": "timeout",
                         "css": "col-md-6",
